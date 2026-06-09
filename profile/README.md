@@ -1,1 +1,1 @@
-## Hi there 👋
+## riftmc.eu
